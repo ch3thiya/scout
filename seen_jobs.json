@@ -915,5 +915,19 @@
         "url": "https://careers.unilever.com/en/job/colombo/finance-controller-foods-sri-lanka/34155/103810350032",
         "reason": "Matched exact word 'intern' in parent (Depth 2): \"Account Manager - Distributive Trade Colombo, Sri Lanka Save Job Intern - Market...\"",
         "first_seen": "2026-12-03T10:00:40.855258"
+    },
+    {
+        "company": "deloitte",
+        "title": "Audit Senior - Internal Audit",
+        "url": "https://southasiacareers.deloitte.com/job/Colombo-Audit-Senior-Internal-Audit/44119644/",
+        "reason": "Matched exact word 'intern' in parent (Depth 4): \"T&T : Business Development - Intern \tColombo, LK\tNov 25, 2026\t  Audit Senior - I...\"",
+        "first_seen": "2026-12-07T21:36:29.380278"
+    },
+    {
+        "company": "deloitte",
+        "title": "Executive - Internal Audit",
+        "url": "https://southasiacareers.deloitte.com/job/Colombo-Executive-Internal-Audit/44118544/",
+        "reason": "Matched exact word 'intern' in parent (Depth 4): \"T&T : Business Development - Intern \tColombo, LK\tNov 25, 2026\t  Audit Senior - I...\"",
+        "first_seen": "2026-12-07T21:36:29.380280"
     }
 ]
