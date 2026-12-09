@@ -936,5 +936,12 @@
         "url": "https://careers.unilever.com/en/job/colombo/commercial-finance-manager-foods-sri-lanka/34155/103813381504",
         "reason": "Matched exact word 'intern' in parent (Depth 2): \"Account Manager - Distributive Trade Colombo, Sri Lanka Save Job Intern - Market...\"",
         "first_seen": "2026-12-08T20:09:37.096789"
+    },
+    {
+        "company": "millennium it",
+        "title": "Intern - Cyber Security",
+        "url": "https://www.careers-page.com/mitesp/job/8XR6W55R",
+        "reason": "Direct match on word 'intern'",
+        "first_seen": "2026-12-09T23:16:39.401017"
     }
 ]
