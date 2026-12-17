@@ -950,5 +950,40 @@
         "url": "https://southasiacareers.deloitte.com/job/Colombo-EA-IT-Help-Desk-Intern/42284644/",
         "reason": "Direct match on word 'intern'",
         "first_seen": "2026-12-15T04:45:47.478622"
+    },
+    {
+        "company": "xeynergy",
+        "title": "Intern -Quality Assurance - Internship - Active - Hybrid - 1 position - About Xeynergy Xeynergy is a Software Development and IT Services company based in Sri Lanka, working with reputed clients across international markets.... - Posted 12/17/2026",
+        "url": "https://xeynergy.accxis360.com/jobs/6b23762a03e8b9ddfaffa1f6",
+        "reason": "Direct match on word 'intern'",
+        "first_seen": "2026-12-17T14:59:10.826024"
+    },
+    {
+        "company": "xeynergy",
+        "title": "Data Analytics & AWS Application Engineer - Permanent - Active - Hybrid - 1 position - We are looking for a Data Analytics & AWS Application Engineer with strong expertise in Amazon QuickSight as the primary skill set.... - Posted 12/10/2026",
+        "url": "https://xeynergy.accxis360.com/jobs/6b1a56551e4ddcfa07e9fb47",
+        "reason": "Matched exact word 'intern' in parent (Depth 1): \"Intern -Quality Assurance  Internship  Active Hybrid 1 position  About Xeynergy ...\"",
+        "first_seen": "2026-12-17T14:59:10.826033"
+    },
+    {
+        "company": "xeynergy",
+        "title": "Senior Software Engineer - AI - Permanent - Active - Hybrid - 1 position - Xeynergy is a Software Development and IT Services company based in Colombo, Sri Lanka which provides software development services to reputed offshore... - Posted 11/23/2026",
+        "url": "https://xeynergy.accxis360.com/jobs/6b0426b8e43ce419d4a8ac38",
+        "reason": "Matched exact word 'intern' in parent (Depth 1): \"Intern -Quality Assurance  Internship  Active Hybrid 1 position  About Xeynergy ...\"",
+        "first_seen": "2026-12-17T14:59:10.826035"
+    },
+    {
+        "company": "xeynergy",
+        "title": "Customer Support Specialist - Permanent - Active - Remote - 2 positions - About Us Xeynergy is a dynamic Software Development and IT Services company based in Colombo, Sri Lanka. Our primary focus is providing... - Posted 11/6/2026",
+        "url": "https://xeynergy.accxis360.com/jobs/6aed8fee505bb1c36078b9a8",
+        "reason": "Matched exact word 'intern' in parent (Depth 1): \"Intern -Quality Assurance  Internship  Active Hybrid 1 position  About Xeynergy ...\"",
+        "first_seen": "2026-12-17T14:59:10.826036"
+    },
+    {
+        "company": "xeynergy",
+        "title": "Finance Executive - Permanent - Active - Hybrid - 1 position - Xeynergy is a Software Development and IT Services company based in Sri Lanka and the USA, providing software development services to reputed... - Posted 11/5/2026",
+        "url": "https://xeynergy.accxis360.com/jobs/6aec1d00505bb1c360777206",
+        "reason": "Matched exact word 'intern' in parent (Depth 1): \"Intern -Quality Assurance  Internship  Active Hybrid 1 position  About Xeynergy ...\"",
+        "first_seen": "2026-12-17T14:59:10.826038"
     }
 ]
