@@ -985,5 +985,12 @@
         "url": "https://xeynergy.accxis360.com/jobs/6aec1d00505bb1c360777206",
         "reason": "Matched exact word 'intern' in parent (Depth 1): \"Intern -Quality Assurance  Internship  Active Hybrid 1 position  About Xeynergy ...\"",
         "first_seen": "2026-12-17T14:59:10.826038"
+    },
+    {
+        "company": "millennium it",
+        "title": "Intern - Marketing",
+        "url": "https://www.careers-page.com/mitesp/job/4R7WX6V7",
+        "reason": "Direct match on word 'intern'",
+        "first_seen": "2026-12-18T14:49:57.270118"
     }
 ]
